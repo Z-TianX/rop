@@ -1,0 +1,4 @@
+[*] pop_eax=0x80bb196 pop_edx_ecx_ebx=0x806eb90 int80=0x8049421 binsh=0x80be408
+PWNED_RET2SYSCALL
+uid=0(root) gid=0(root) groups=0(root)
+

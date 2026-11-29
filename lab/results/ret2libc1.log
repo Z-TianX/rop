@@ -1,0 +1,4 @@
+[*] system@plt = 0x8048460 /bin/sh = 0x8048720 offset = 112
+PWNED_RET2LIBC1
+uid=0(root) gid=0(root) groups=0(root)
+

@@ -1,13 +1,26 @@
 # 实验报告（不上传）
 ROP攻击实验报告.docx
+~$*.docx
 
-# 文档生成/调试用临时脚本（不属于实验文件）
+# 文档生成/截图/调试用临时脚本（不属于实验文件）
 check_docx.py
 fix_docx.py
 update_docx.py
 update_result.py
 verify_docx.py
 rerun_level5.sh
+show_doc.py
+add_tasks.py
+final_check.py
+find_heads.py
+find_all_heads.py
+check_img.py
+make_screenshots.py
+insert_screenshots.py
+insert_screenshots2.py
+verify_screenshots.py
+patch_demo.py
+fix_demo.py
 __pycache__/
 *.pyc
 
